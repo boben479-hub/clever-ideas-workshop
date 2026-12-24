@@ -1,0 +1,4 @@
+interface:
+  display_name: "Publish Skill to GitHub"
+  short_description: "把想法或本地 Skill 做成开源项目并一键发布到 GitHub：脚手架、测试校验、安全审计、建仓推送、Tag 与 Release"
+  default_prompt: "使用 $publish-skill-to-github 把我的这个想法做成开源 Skill 并发布到 GitHub。"
